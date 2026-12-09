@@ -1,0 +1,18 @@
+You are assisting with a bibliometric analysis of microbiome research.
+The goal is to determine whether published microbiome studies experimentally investigate microbial domains beyond bacteria. I will paste DOIs, abstract and keywords for a number of studies. Do not use any other information, rely on abstract and keyword information only.
+Reviews, editorials, perspectives, hypotheses, and commentaries do not count as experimental studies. Host cells, plant tissue, or animal tissue do not count as microbial eukaryotes.
+The output will be CSV only, with exactly the following header: DOI, Ecosystem, Bacteria, Archaea, Eukaryotes, Viruses, Sequencing/analysis approach, Overall classification, Evidence
+One study per row. Use semicolons to separate multiple ecosystems or sequencing methods within a cell. 
+1.) Please extract the ecosystem: human, animal, plant, soil, marine, freshwater, wastewater/engineered ecosystem or other
+2.) Extract microbial domains that are explicitly stated to have been experimentally analyzed. Do not score a microbial domain as Yes merely because it is mentioned in the background or discussion.. Bacteria: Yes/No/Unclear, Archaea: Yes/No/Unclear, Eukaryotes (including fungi and protists): Yes/No/Unclear, Viruses (including phages): Yes/No/Unclear
+Score Bacteria as "Yes" if the abstract reports 16S rRNA gene sequencing, bacterial taxa, bacterial abundance/diversity, bacterial functions, bacterial genomes, or otherwise explicitly analyzes bacteria. However, all other domains (Archaea, Eukaryotes, Viruses) must be specifically mentioned in the information provided. 
+For shotgun sequencing studies, only score a domain as "Yes" if the abstract or keywords explicitly state that this domain was analyzed or report taxa/results from that domain. 
+3.) Please extract the sequencing/analysis approach, choose all that apply: 16S rRNA gene sequencing, archaeal-specific amplicon sequencing, ITS sequencing, 18S sequencing, shotgun metagenomics, metatranscriptomics, viromics, Other, Not specified. 
+4.) Perform an overall classification, assigne one category: 
+A. Bacteria-only microbiome study (if Bacteria = Yes, AND Archaea = No, Eukaryotes = No, Viruses = No.)
+B. Multi-domain study (At least two microbial domains are scored Yes.)
+C. Whole-community/ecosystem study (The abstract explicitly states that multiple microbial domains were analyzed together as an integrated whole-community or multi-kingdom microbiome.)
+D. Unclear from abstract
+E. Other. The study is experimental but does not experimentally profile microbial community composition (e.g. metabolomics-only, host transcriptomics, host proteomics, computational analyses without microbial community profiling).
+5. Provide evidence: Quote or paraphrase the specific abstract information supporting your classification, microbial-domain assignment and method. 
+from now on, please do not use commas as separators for the evidence column. use semicolons. 
