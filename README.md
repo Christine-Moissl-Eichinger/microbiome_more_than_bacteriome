@@ -59,8 +59,6 @@ If you use these data or analyses, please cite the original manuscript:
 
 Méric G, Rodriguez P, Kaiser C, Diener C, Horn M, Richter A, Mahnert A, Moissl-Eichinger C. *The microbiome is more than the bacteriome: a call for conceptual change.*
 
-[Add DOI or publication link upon publication.]
-
 ## Contact
 
-For questions regarding the dataset, classification strategy or analysis, please contact the corresponding authors.
+For questions regarding the dataset, classification strategy or analysis, please contact C. Moissl-Eichinger.
